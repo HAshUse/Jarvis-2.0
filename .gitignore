@@ -1,0 +1,9 @@
+.env
+credentials.json
+token.json
+jarvis_data.json
+OpenJarvis/
+Jarvis/
+__pycache__/
+*.pyc
+.keep
