@@ -1,0 +1,11 @@
+SpeechRecognition==3.16.0
+sounddevice
+scipy
+pyttsx3
+pywhatkit
+AppOpener
+groq
+python-dotenv
+keyboard
+uvicorn
+openwakeword
